@@ -1834,5 +1834,23 @@
         "action_qty": 0.0,
         "action_price": 0.0,
         "action_amount": 0.0
+    },
+    {
+        "date": "2026-12-01",
+        "close": 39.6,
+        "exchange_rate": 1325.78,
+        "step": 10,
+        "holdings": 10.0,
+        "average_price": 159.16,
+        "total_assets": 2238.39,
+        "net_assets": 2136.08,
+        "total_assets_krw": 2967613,
+        "net_assets_krw": 2831967,
+        "profit_rate_pct": -34.17,
+        "net_profit_rate_pct": -37.17,
+        "action_type": "원금 소진 대기",
+        "action_qty": 0.0,
+        "action_price": 0.0,
+        "action_amount": 0.0
     }
 ]
